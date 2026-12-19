@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>사라힐 SARAHILL · 진리북스 | 제주 글쓰기 · 책쓰기 · 출판</title>
+    <link>https://sarahill-edu.kr/</link>
+    <atom:link href="https://sarahill-edu.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <description>제주 작가 강사라 대표가 이끄는 사라힐(SARAHILL) · 진리북스 공식 홈페이지입니다. 제주 글쓰기·책쓰기 교육, 1:1 비즈니스 브랜딩 컨설팅, 제주 출판(진리북스) 및 문학필사단을 안내합니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Tue, 08 Dec 2026 01:10:00 +0000</lastBuildDate>
+    <item>
+      <title>사라힐 SARAHILL · 진리북스 공식 홈페이지</title>
+      <link>https://sarahill-edu.kr/</link>
+      <guid isPermaLink="true">https://sarahill-edu.kr/</guid>
+      <pubDate>Wed, 02 Dec 2026 05:25:00 +0000</pubDate>
+      <description>자신의 경험과 전문성을 경제적 가치로 연결하세요. 제주 작가 강사라 대표의 제주 글쓰기·책쓰기 교육, 1:1 비즈니스 브랜딩 컨설팅, 제주 출판 진리북스 공식 안내.</description>
+    </item>
+    <item>
+      <title>모집 중인 교육 · 프로그램 안내 | 사라힐 SARAHILL</title>
+      <link>https://sarahill-edu.kr/board</link>
+      <guid isPermaLink="true">https://sarahill-edu.kr/board</guid>
+      <pubDate>Tue, 08 Dec 2026 01:10:00 +0000</pubDate>
+      <description>지금 접수 중인 사라힐 글쓰기·책쓰기·컨설팅 교육 프로그램의 모집 일정을 한눈에 확인하고 신청하세요.</description>
+    </item>
+    <item>
+      <title>교육 · 컨설팅 신청하기 | 사라힐 SARAHILL</title>
+      <link>https://sarahill-edu.kr/apply</link>
+      <guid isPermaLink="true">https://sarahill-edu.kr/apply</guid>
+      <pubDate>Tue, 08 Dec 2026 01:10:00 +0000</pubDate>
+      <description>사라힐 글쓰기·책쓰기 교육 및 1:1 비즈니스 브랜딩 컨설팅 온라인 신청 페이지입니다.</description>
+    </item>
+  </channel>
+</rss>
